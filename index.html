@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diva · Hair, Beauty &amp; Makeup, Mayur Vihar Phase 2</title>
+<meta name="description" content="Hair, beauty and makeup salon in Pocket C, Mayur Vihar Phase 2. Rated 4.9 on Google. Book on WhatsApp.">
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Diva. One idea: the red honeycomb partition and the lit mirrors inside the salon. */
+:root{--red:#B0121F;--red2:#7A0A14;--black:#150B0C;--shell:#FBF4F1;--rose:#F3DEDA;--ink:#221213;--mute:#7E6465;--line:rgba(34,18,19,.13);--d:'Prata',Georgia,serif;--s:'Outfit',system-ui,sans-serif;--e:cubic-bezier(.2,.7,.1,1);--hex:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;overflow-x:clip}body{font:300 16.5px/1.65 var(--s);background:var(--shell);color:var(--ink)}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer}
+.wrap{width:min(1220px,100% - 44px);margin:0 auto}h2{font:400 clamp(34px,4.8vw,66px)/1.1 var(--d)}h2 i{font-style:normal;color:var(--red)}
+.k{font:600 11.5px var(--s);letter-spacing:.32em;text-transform:uppercase;color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 28px;border-radius:99px;font-weight:600;font-size:15px;transition:transform .3s var(--e);white-space:nowrap}.btn:hover{transform:translateY(-2px)}
+.b-r{background:var(--red);color:#fff}.b-w{background:#fff;color:var(--red2)}.b-l{border:1.5px solid currentColor}
+.note{background:var(--black);color:#c6a9aa;font-size:12px;text-align:center;padding:7px 14px}
+.hdr{position:sticky;top:0;z-index:50;background:rgba(251,244,241,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;justify-content:space-between;align-items:center;height:74px;gap:14px}
+.logo{line-height:1}.logo b{font:400 30px var(--d);color:var(--red);letter-spacing:.06em}.logo small{display:block;font:600 8.5px var(--s);letter-spacing:.34em;margin-top:3px;white-space:nowrap}
+.nav{display:flex;gap:28px;font-weight:500;font-size:14.5px}.nav a:hover{color:var(--red)}
+.hero{position:relative;background:var(--red2);color:#fff;overflow:hidden}
+.comb{position:absolute;inset:0;opacity:.5;pointer-events:none}.comb svg{width:100%;height:100%}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;align-items:center;min-height:calc(100svh - 109px);padding:60px 0}
+.hero h1{font:400 clamp(100px,17vw,250px)/.82 var(--d);letter-spacing:.01em}
+.hero h1 small{display:block;font:500 clamp(13px,1.5vw,19px)/1 var(--s);letter-spacing:.58em;text-transform:uppercase;margin-top:26px}
+.hero p{max-width:430px;margin:26px 0 30px;color:#fbdcdd}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.rate{display:flex;align-items:center;gap:14px;margin-top:36px}.rate b{font:400 46px/1 var(--d)}.rate span{font-size:13.5px;color:#f5c9cb}
+.mirror{justify-self:center;width:min(460px,100%);padding:30px;background:linear-gradient(#c8b6a2,#a48e77);border-radius:26px;box-shadow:0 50px 70px -30px rgba(0,0,0,.65);position:relative}
+.mirror .gl{aspect-ratio:4/5;overflow:hidden;border-radius:10px;position:relative;background:#222}
+.mirror .gl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s,transform 6s linear;transform:scale(1.1)}.mirror .gl img.on{opacity:1;transform:scale(1)}
+.mirror .gl::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.28),transparent 35%)}
+.bulb{position:absolute;width:18px;height:18px;margin:-9px;border-radius:50%;background:#7d6b58;transition:background .3s,box-shadow .3s}
+.mirror.lit .bulb{background:#fff8e2;box-shadow:0 0 12px 4px rgba(255,236,180,.95),0 0 34px 12px rgba(255,214,130,.55)}
+.sw{position:absolute;left:50%;bottom:-22px;transform:translateX(-50%);height:44px;padding:0 20px;border-radius:99px;background:var(--black);color:#fff;font-weight:600;font-size:13.5px;white-space:nowrap}
+.hexes{padding:130px 0 110px}
+.cols{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}.cols p{max-width:340px;color:var(--mute)}
+.honey{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:56px;padding-bottom:70px}
+.hx{position:relative;aspect-ratio:1/1.08;clip-path:var(--hex);overflow:hidden;cursor:pointer;background:var(--red)}
+.hx:nth-child(even){transform:translateY(60px)}
+.hx img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--e),filter .5s}
+.hx span{position:absolute;inset:0;display:grid;place-items:center;text-align:center;background:rgba(122,10,20,.86);color:#fff;opacity:0;transition:opacity .4s;padding:20px;font:400 22px/1.3 var(--d)}
+.hx:hover span,.hx:focus-visible span,.hx.on span{opacity:1}.hx:hover img{transform:scale(1.12)}
+.menu{background:var(--black);color:#fff;padding:120px 0}
+.menu .k{color:#ff8a92}.menu h2 i{color:#ff6b76}
+.mg{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:44px;margin-top:44px;align-items:start}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.tabs button{height:46px;padding:0 22px;border-radius:99px;border:1px solid rgba(255,255,255,.22);font-weight:500}.tabs button.on{background:var(--red);border-color:var(--red)}
+.sv{display:grid;grid-template-columns:1fr auto auto;gap:18px;align-items:center;padding:19px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.sv b{font:400 20px var(--d);display:block}.sv small{color:#b79b9d}.sv em{font-style:normal;font-weight:600}
+.pl{width:44px;height:44px;border-radius:50%;border:1.5px solid #ff6b76;color:#ff6b76;font-size:22px;line-height:1}.pl.on{background:var(--red);border-color:var(--red);color:#fff}
+.bk{position:sticky;top:96px;background:#fff;color:var(--ink);border-radius:24px;padding:28px}
+.bk h3{font:400 28px var(--d)}.sel{margin:14px 0;min-height:56px}.sel div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.tot{display:flex;justify-content:space-between;font:400 24px var(--d);padding:6px 0 16px}
+.days{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}.days button{flex:none;width:62px;padding:8px 0;border:1.5px solid var(--line);border-radius:16px;line-height:1.2}.days b{display:block;font:400 21px var(--d)}.days small{font-size:11px;color:var(--mute)}.days .on{background:var(--red);border-color:var(--red);color:#fff}.days .on small{color:#ffd}
+.slots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:12px 0}.slots button{height:40px;border:1.5px solid var(--line);border-radius:10px;font-size:13px;font-weight:500}.slots .on{background:var(--ink);color:#fff}
+.bk input{width:100%;height:48px;border:1.5px solid var(--line);border-radius:12px;padding:0 14px;margin-bottom:8px}.err{display:none;color:var(--red);font-size:13px;font-weight:600;margin-bottom:8px}
+.fine{font-size:12px;color:var(--mute);margin-top:10px;text-align:center}
+.bridal{padding:120px 0;background:var(--rose)}
+.br{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:60px;align-items:center}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px}.duo img{width:100%;aspect-ratio:3/4.4;object-fit:cover;border-radius:200px 200px 12px 12px}.duo img:last-child{transform:translateY(46px)}
+.steps{margin:28px 0 30px}.steps div{display:grid;grid-template-columns:46px 1fr;gap:14px;padding:16px 0;border-top:1px solid rgba(122,10,20,.18)}.steps b{font:400 20px var(--d);color:var(--red)}
+.inside{padding:120px 0}
+.pan{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:40px}.pan img{width:100%;height:440px;object-fit:cover;border-radius:18px}
+.visit{background:var(--red);color:#fff;padding:100px 0}
+.vg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-top:40px}.vg div{border-top:1px solid rgba(255,255,255,.35);padding-top:18px}.vg span{display:block;font-size:11.5px;letter-spacing:.28em;text-transform:uppercase;color:#ffc9cd;margin-bottom:8px}
+footer{background:var(--black);color:#b79b9d;padding:50px 20px 100px;text-align:center}footer b{font:400 60px var(--d);color:#fff;display:block}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;height:54px;padding:0 22px;border-radius:99px;background:#25D366;color:#fff;font-weight:700;display:flex;align-items:center;box-shadow:0 12px 28px -8px rgba(0,0,0,.45)}
+@media(max-width:1000px){.nav{display:none}.hero .wrap,.mg,.br{grid-template-columns:minmax(0,1fr)}.bk{position:relative;top:0}.honey{grid-template-columns:repeat(3,minmax(0,1fr))}.vg{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:660px){.wrap{width:calc(100% - 32px)}.hdr .btn{height:42px;padding:0 18px;font-size:13.5px}.hero .wrap{min-height:0;padding:44px 0 64px}.mirror{padding:20px}
+ .hexes,.menu,.bridal,.inside,.visit{padding:76px 0}.honey{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding-bottom:40px}.hx:nth-child(even){transform:translateY(36px)}.hx span{font-size:16px}
+ .sv{grid-template-columns:1fr auto auto;gap:10px}.sv b{font-size:17px}.bk{padding:20px}.pan{grid-template-columns:1fr 1fr}.pan img{height:220px}.pan img:first-child{grid-column:1/-1}.duo{gap:10px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="note">Design preview by Kavimir · photos from the salon's Google listing · service prices are placeholders</div>
+<header class="hdr"><div class="wrap"><a href="#top" class="logo"><b>DIVA</b><small>HAIR · BEAUTY · MAKEUP</small></a><nav class="nav"><a href="#work">Our work</a><a href="#menu">Services</a><a href="#bridal">Bridal</a><a href="#inside">Inside</a><a href="#visit">Visit</a></nav><a class="btn b-r" href="#menu">Book now</a></div></header>
+<main id="top">
+<section class="hero"><div class="comb" aria-hidden="true" id="comb"></div><div class="wrap">
+ <div><h1>Diva<small>hair · beauty · makeup</small></h1><p>Your neighbourhood salon in Pocket C, Mayur Vihar Phase 2. Sit down in front of the lights and walk out feeling like the name on the door.</p><div class="cta"><a class="btn b-w" href="#menu">Book a chair</a><a class="btn b-l" href="#work">See our work</a></div><div class="rate"><b>4.9</b><span>★★★★★<br>from 724 Google reviews</span></div></div>
+ <div class="mirror" id="mirror"><div class="gl" id="gl"></div><button class="sw" id="swb">Lights on / off</button></div></div></section>
+<section class="hexes" id="work"><div class="wrap"><div class="cols"><div><span class="k">Our work</span><h2 style="margin-top:16px">Straight from <i>our chairs</i></h2></div><p>Tap a cell to see it, then add that service to your booking.</p></div><div class="honey" id="honey"></div></div></section>
+<section class="menu" id="menu"><div class="wrap"><span class="k">Services</span><h2 style="margin-top:16px">Build your <i>appointment</i></h2><div class="mg"><div><div class="tabs" id="tabs"></div><div id="svs"></div></div>
+ <div class="bk"><h3>Your visit</h3><div class="sel" id="sel"></div><div class="tot"><span>Estimate</span><span id="tot">₹0</span></div><div class="days" id="days"></div><div class="slots" id="slots"></div><input id="bn" placeholder="Your name"><input id="bp" placeholder="Phone number" inputmode="tel"><p class="err" id="err"></p><button class="btn b-r" id="go" style="width:100%">Request on WhatsApp</button><p class="fine">Prices are placeholders. Pay at the salon.</p></div></div></div></section>
+<section class="bridal" id="bridal"><div class="wrap br"><div class="duo"><img src="img/saree.jpg" alt="A bride-ready look in a pink bandhani saree" loading="lazy"><img src="img/lehenga.jpg" alt="A client in an embroidered lehenga after makeup" loading="lazy"></div>
+ <div><span class="k">Bridal &amp; occasion</span><h2 style="margin-top:16px">Your day, <i>planned calmly</i></h2><div class="steps"><div><b>01</b><p>Talk it through: outfit, jewellery, timings and the look you want.</p></div><div><b>02</b><p>A trial for hair and makeup, adjusted until it feels like you.</p></div><div><b>03</b><p>On the day: skin prep, makeup, hair, draping and a final check.</p></div></div><button class="btn b-r" data-quick="Bridal makeup">Add bridal makeup</button></div></div></section>
+<section class="inside" id="inside"><div class="wrap"><span class="k">Inside</span><h2 style="margin-top:16px">Find the <i>red sign</i></h2><div class="pan"><img src="img/salon.jpg" alt="Salon chairs, lit mirrors and the red honeycomb partition" loading="lazy"><img src="img/sign.jpg" alt="The Diva hair beauty makeup sign outside" loading="lazy"><img src="img/chairs.jpg" alt="The styling stations" loading="lazy"></div></div></section>
+<section class="visit" id="visit"><div class="wrap"><h2>Come and sit in the light.</h2><div class="vg"><div><span>Address</span>119A Pocket C, Mayur Vihar Phase 2, opposite DDA Market, Delhi 110091</div><div><span>Phone</span><a href="tel:+917678188464">076781 88464</a></div><div><span>Hours</span>Open till 8 PM (please call to confirm)</div></div><div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:34px"><a class="btn b-w" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Diva+hair+beauty+makeup+Mayur+Vihar">Get directions</a><a class="btn b-l" href="tel:+917678188464">Call the salon</a></div></div></section>
+</main>
+<footer><b>DIVA</b><p>Hair · Beauty · Makeup · Mayur Vihar Phase 2</p><p style="font-size:12.5px;margin-top:16px">Website design preview by Kavimir · 2026</p></footer>
+<a class="wa" id="waf" target="_blank" rel="noopener">WhatsApp</a>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],inr=n=>'₹'+n.toLocaleString('en-IN'),wa=m=>'https://wa.me/917678188464?text='+encodeURIComponent(m),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* honeycomb backdrop */
+(function(){let h='';const R=46;for(let r=0;r<14;r++)for(let c=0;c<22;c++){const x=c*R*1.55,y=r*R*1.78+(c%2)*R*.89;const p=[0,1,2,3,4,5].map(i=>`${(x+R*.86*Math.cos(i*Math.PI/3)).toFixed(0)},${(y+R*.86*Math.sin(i*Math.PI/3)).toFixed(0)}`).join(' ');h+=`<polygon points="${p}" fill="none" stroke="#d8303e" stroke-width="5" opacity="${((r*7+c*3)%10)/14+.15}"/>`}$('#comb').innerHTML=`<svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">${h}</svg>`})();
+/* mirror */
+const HM=['straight','saree','curls','balayage','bun','glam'];$('#gl').innerHTML=HM.map((h,i)=>`<img src="img/${h}.jpg" alt="${i?'':'Hair styled at Diva'}" class="${i?'':'on'}">`).join('');
+const m=$('#mirror');[...[8,24,40,56,72,88].map(x=>[x+2,3]),...[18,34,50,66,82].map(y=>[3.4,y]),...[18,34,50,66,82].map(y=>[96.6,y])].forEach(([x,y])=>{const b=document.createElement('i');b.className='bulb';b.style.left=x+'%';b.style.top=y+'%';m.appendChild(b)});
+setTimeout(()=>m.classList.add('lit'),700);$('#swb').onclick=()=>m.classList.toggle('lit');
+let hi=0;if(!still)setInterval(()=>{const c=$('#gl').children;c[hi].classList.remove('on');hi=(hi+1)%c.length;c[hi].classList.add('on')},3800);
+/* services: placeholders */
+const S={Hair:[['Haircut & blow dry','Wash, cut and finish',500],['Smoothening','Sleek, frizz-free length',3500],['Keratin treatment','Shine and manageability',4500],['Global colour','Single shade, roots to ends',2500],['Balayage / highlights','Hand-painted warmth',4000],['Curls & styling','Heat styling for the evening',800]],
+ Beauty:[['Facial','Chosen after a skin check',900],['Clean-up','Quick refresh',450],['Waxing (arms & legs)','Smooth finish',500],['Threading','Brows and upper lip',100],['Manicure & pedicure','Soak, shape, polish',900]],
+ Makeup:[['Bridal makeup','With hair and draping',12000],['Engagement makeup','Soft or full glam',6000],['Party makeup','With hairstyle',2500],['Bridal bun','Pinned, with flowers',1200],['Saree draping','Neat pleats that stay',500]]};
+const ALL=Object.values(S).flat();let cat='Hair',pick=[],day=0,slot='';
+function draw(){$('#tabs').innerHTML=Object.keys(S).map(c=>`<button class="${c===cat?'on':''}" data-c="${c}">${c}</button>`).join('');
+ $('#svs').innerHTML=S[cat].map(([n,d,p])=>`<div class="sv"><div><b>${n}</b><small>${d}</small></div><em>from ${inr(p)}</em><button class="pl ${pick.includes(n)?'on':''}" data-s="${n}" aria-label="Add ${n}">${pick.includes(n)?'✓':'+'}</button></div>`).join('');
+ $('#sel').innerHTML=pick.map(n=>`<div><span>${n}</span><span>${inr(ALL.find(s=>s[0]===n)[2])}</span></div>`).join('')||'<p style="color:var(--mute)">Tap + to add services.</p>';$('#tot').textContent=inr(pick.reduce((t,n)=>t+ALL.find(s=>s[0]===n)[2],0))}
+const D=[...Array(10)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()+i+1);return d});
+function when(){$('#days').innerHTML=D.map((d,i)=>`<button class="${i===day?'on':''}" data-day="${i}"><small>${d.toLocaleDateString('en-IN',{weekday:'short'})}</small><b>${d.getDate()}</b><small>${d.toLocaleDateString('en-IN',{month:'short'})}</small></button>`).join('');$('#slots').innerHTML=['11 AM','12 PM','1 PM','2 PM','3 PM','4 PM','5 PM','6 PM'].map(t=>`<button class="${t===slot?'on':''}" data-t="${t}">${t}</button>`).join('')}
+draw();when();
+const W=[['straight','Sleek straight','Smoothening'],['curls','Long curls','Curls & styling'],['balayage','Warm balayage','Balayage / highlights'],['bun','Bridal bun','Bridal bun'],['saree','Festive glam','Party makeup'],['lehenga','Lehenga look','Engagement makeup'],['glam','Saree evening','Saree draping'],['length','Healthy length','Haircut & blow dry']];
+$('#honey').innerHTML=W.map(([i,n,s])=>`<button class="hx" data-hx="${s}"><img src="img/${i}.jpg" alt="${n}" loading="lazy"><span>${n}<br><small style="font:600 12px var(--s);letter-spacing:.14em;text-transform:uppercase">Add to visit</small></span></button>`).join('');
+function toggle(n,force){if(force){if(!pick.includes(n))pick.push(n)}else pick=pick.includes(n)?pick.filter(x=>x!==n):[...pick,n];cat=Object.keys(S).find(c=>S[c].some(s=>s[0]===n));draw()}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.c){cat=d.c;draw()}else if(d.s)toggle(d.s);else if(d.day!==undefined){day=+d.day;when()}else if(d.t){slot=d.t;when()}
+ else if(d.quick){toggle(d.quick,1);$('#menu').scrollIntoView()}else if(d.hx){if(matchMedia('(hover:none)').matches&&!b.classList.contains('on')){$$('.hx').forEach(x=>x.classList.remove('on'));b.classList.add('on');return}toggle(d.hx,1);$('#menu').scrollIntoView()}});
+$('#go').onclick=()=>{const er=!pick.length?'Add at least one service.':!slot?'Pick a time.':$('#bn').value.trim().length<2||!/^[6-9]\d{9}$/.test($('#bp').value.replace(/\D/g,'').slice(-10))?'Add your name and a 10-digit number.':'';$('#err').textContent=er;$('#err').style.display=er?'block':'none';if(er)return;
+ window.open(wa(`Hi Diva! Booking request from your website:\n${pick.map(p=>'• '+p).join('\n')}\n${D[day].toDateString()} at ${slot}\nName: ${$('#bn').value} (${$('#bp').value})`),'_blank')};
+$('#waf').href=wa('Hi Diva! I would like to book an appointment.');
+</script>
+</body>
+</html>
